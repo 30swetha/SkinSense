@@ -1,0 +1,234 @@
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\components\ChatbotWidget.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u            no-unused-vars
+  16:13  error  'user' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u     no-unused-vars
+  16:22  error  'useAuth' is not defined                                                                 no-undef
+  58:19  error  'payload' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\components\HeroSection.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\components\Navbar.jsx
+   3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              no-unused-vars
+  29:9   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  27 |     // Close mobile menu on route change
+  28 |     useEffect(() => {
+> 29 |         setIsMobileMenuOpen(false);
+     |         ^^^^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  30 |     }, [location.pathname]);
+  31 |
+  32 |     const navLinks = [  react-hooks/set-state-in-effect
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\components\ProductCard.jsx
+   1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u             no-unused-vars
+  12:13  error  'wishlist' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\context\AuthContext.jsx
+  12:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  10 |         const savedUser = localStorage.getItem('skinsense_user');
+  11 |         if (savedUser) {
+> 12 |             setUser(JSON.parse(savedUser));
+     |             ^^^^^^^ Avoid calling setState() directly within an effect
+  13 |         }
+  14 |     }, []);
+  15 |  react-hooks/set-state-in-effect
+  53:14  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           react-refresh/only-export-components
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\context\CartContext.jsx
+  11:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+   9 |         const saved = localStorage.getItem('skinsense_cart');
+  10 |         if (saved) {
+> 11 |             setItems(JSON.parse(saved));
+     |             ^^^^^^^^ Avoid calling setState() directly within an effect
+  12 |         }
+  13 |     }, []);
+  14 |  react-hooks/set-state-in-effect
+  54:14  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-refresh/only-export-components
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\context\WishlistContext.jsx
+  11:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+   9 |         const saved = localStorage.getItem('skinsense_wishlist');
+  10 |         if (saved) {
+> 11 |             setWishlist(JSON.parse(saved));
+     |             ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  12 |         }
+  13 |     }, []);
+  14 |  react-hooks/set-state-in-effect
+  38:14  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           react-refresh/only-export-components
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\pages\CarePlan.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u         no-unused-vars
+   9:13  error  'user' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  89:18  error  'e' is defined but never used                                                         no-unused-vars
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\pages\Cart.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\pages\Dashboard.jsx
+    2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          no-unused-vars
+   16:9   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  14 |     useEffect(() => {
+  15 |         const passportData = JSON.parse(localStorage.getItem('beauty_passport') || '[]');
+> 16 |         setHistory(passportData);
+     |         ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  17 |
+  18 |         // Format for Recharts
+  19 |         const formatted = passportData.map(scan => {                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        react-hooks/set-state-in-effect
+  196:38  error  Error: Cannot create components during render
+
+Components created during render will reset their state each time they are created. Declare components outside of render.
+
+  194 |                   <XAxis dataKey="name" stroke="#666" fontSize={12} tickLine={false} axisLine={false} />
+  195 |                   <YAxis stroke="#666" fontSize={12} tickLine={false} axisLine={false} domain={[0, 100]} />
+> 196 |                   <Tooltip content={<CustomTooltip />} />
+      |                                      ^^^^^^^^^^^^^ This component is created during render
+  197 |                   <Line type="monotone" dataKey="Acne" stroke="#ff6b9d" strokeWidth={3} dot={{r: 4, strokeWidth: 2}} activeDot={{r: 6}} />
+  198 |                   <Line type="monotone" dataKey="Dark Circles" stroke="#a855f7" strokeWidth={3} dot={{r: 4, strokeWidth: 2}} />
+  199 |                   <Line type="monotone" dataKey="Hyperpigmentation" stroke="#00d4ff" strokeWidth={3} dot={{r: 4, strokeWidth: 2}} />
+
+  67 |   };
+  68 |
+> 69 |   const CustomTooltip = ({ active, payload, label }) => {
+     |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 70 |     if (active && payload && payload.length) {
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 71 |       return (
+     …
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 82 |     return null;
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 83 |   };
+     | ^^^^ The component is created during render here
+  84 |
+  85 |   return (
+  86 |     <div className="min-h-screen pt-24 pb-12 px-4 md:px-8 max-w-[1400px] mx-auto flex flex-col md:flex-row gap-8">  react-hooks/static-components
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\pages\Home.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\pages\Login.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  38:18  error  'err' is defined but never used                                                no-unused-vars
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\pages\ProductDetail.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u             no-unused-vars
+  13:13  error  'wishlist' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\pages\Products.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\pages\Register.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  65:18  error  'err' is defined but never used                                                no-unused-vars
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\pages\SkinAnalysis.jsx
+   2:10  error    'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        no-unused-vars
+  25:13  error    Error: Cannot access variable before it is declared
+
+`startCamera` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+  23 |     useEffect(() => {
+  24 |         if (mode === 'camera') {
+> 25 |             startCamera();
+     |             ^^^^^^^^^^^ `startCamera` accessed before it is declared
+  26 |         } else {
+  27 |             stopCamera();
+  28 |         }
+
+  30 |     }, [mode]);
+  31 |
+> 32 |     const startCamera = async () => {
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 33 |         try {
+     | ^^^^^^^^^^^^^
+> 34 |             const mediaStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user' } });
+     | ^^^^^^^^^^^^^
+> 35 |             setStream(mediaStream);
+     | ^^^^^^^^^^^^^
+> 36 |             if (videoRef.current) videoRef.current.srcObject = mediaStream;
+     | ^^^^^^^^^^^^^
+> 37 |         } catch (err) {
+     | ^^^^^^^^^^^^^
+> 38 |             toast.error("Camera access denied");
+     | ^^^^^^^^^^^^^
+> 39 |             setMode('upload');
+     | ^^^^^^^^^^^^^
+> 40 |         }
+     | ^^^^^^^^^^^^^
+> 41 |     };
+     | ^^^^^^^ `startCamera` is declared here
+  42 |
+  43 |     const stopCamera = () => {
+  44 |         if (stream) {  react-hooks/immutability
+  27:13  error    Error: Cannot access variable before it is declared
+
+`stopCamera` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+  25 |             startCamera();
+  26 |         } else {
+> 27 |             stopCamera();
+     |             ^^^^^^^^^^ `stopCamera` accessed before it is declared
+  28 |         }
+  29 |         return () => stopCamera();
+  30 |     }, [mode]);
+
+  41 |     };
+  42 |
+> 43 |     const stopCamera = () => {
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 44 |         if (stream) {
+     | ^^^^^^^^^^^^^^^^^^^^^
+> 45 |             stream.getTracks().forEach(track => track.stop());
+     | ^^^^^^^^^^^^^^^^^^^^^
+> 46 |             setStream(null);
+     | ^^^^^^^^^^^^^^^^^^^^^
+> 47 |         }
+     | ^^^^^^^^^^^^^^^^^^^^^
+> 48 |     };
+     | ^^^^^^^ `stopCamera` is declared here
+  49 |
+  50 |     const captureImage = () => {
+  51 |         if (videoRef.current && canvasRef.current) {                                                                                                                                                                                                                                                                                                                  react-hooks/immutability
+  30:8   warning  React Hook useEffect has a missing dependency: 'stopCamera'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        react-hooks/exhaustive-deps
+  37:18  error    'err' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      no-unused-vars
+
+C:\Users\SWETHA.S\Skinsense\skinsense\src\pages\Wishlist.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+✖ 36 problems (35 errors, 1 warning)
+

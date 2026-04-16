@@ -1,0 +1,316 @@
+{
+  "eb7ac8c3-d118-441b-9075-2c07d305c58f": [
+    {
+      "id": "55b3ef56-7100-4449-b6ea-9b464111982f",
+      "timestamp": "2026-04-15T15:40:26.971081",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 8,
+        "acne": 2,
+        "hyperpigmentation": 4,
+        "overall_health_score": 92,
+        "dominant_condition": "Healthy Skin",
+        "recommendations": [
+          "Continue your current skincare routine as your skin looks healthy.",
+          "Apply a broad-spectrum SPF 30+ daily to prevent future sun damage.",
+          "Maintain skin hydration by drinking plenty of water.",
+          "Use a gentle cleanser to maintain the skin's natural barrier."
+        ]
+      }
+    },
+    {
+      "id": "3a0495fa-5f17-4ccd-bde3-f6397e110e01",
+      "timestamp": "2026-04-15T15:41:51.775734",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 62,
+        "acne": 58,
+        "hyperpigmentation": 52,
+        "overall_health_score": 38,
+        "dominant_condition": "Dark Circles and Widespread Acne",
+        "recommendations": [
+          "Consult a dermatologist for a clinical-grade treatment plan for inflammatory acne.",
+          "Use a targeted treatment with salicylic acid or benzoyl peroxide for active breakouts.",
+          "Incorporate Vitamin C or Niacinamide to help fade post-inflammatory hyperpigmentation.",
+          "Apply broad-spectrum SPF 30+ daily to prevent dark spots from worsening.",
+          "Maintain a consistent sleep schedule and prioritize hydration to address under-eye concerns."
+        ]
+      }
+    },
+    {
+      "id": "20694bb1-2b26-4494-bbc0-71d10fa034bc",
+      "timestamp": "2026-04-15T15:42:20.890092",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 12,
+        "acne": 6,
+        "hyperpigmentation": 9,
+        "overall_health_score": 88,
+        "dominant_condition": "Healthy Skin",
+        "recommendations": [
+          "Maintain a consistent sleep routine to help with under-eye fatigue.",
+          "Continue using a daily SPF to protect against future hyperpigmentation.",
+          "Use a gentle, hydrating cleanser twice daily to maintain clear pores."
+        ]
+      }
+    },
+    {
+      "id": "9e395889-75b4-4679-b9c7-1724ab9705d1",
+      "timestamp": "2026-04-15T15:43:10.733327",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 12,
+        "acne": 4,
+        "hyperpigmentation": 6,
+        "overall_health_score": 88,
+        "dominant_condition": "Healthy Skin",
+        "recommendations": [
+          "Maintain current skincare routine.",
+          "Ensure adequate sleep to minimize mild under-eye shadows.",
+          "Apply a broad-spectrum SPF daily to protect your even skin tone.",
+          "Keep the skin hydrated with a lightweight moisturizer."
+        ]
+      }
+    },
+    {
+      "id": "5c8bce8f-37bc-4ed1-b83c-8c373a65bd14",
+      "timestamp": "2026-04-15T15:43:48.334024",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 12,
+        "acne": 2,
+        "hyperpigmentation": 3,
+        "overall_health_score": 88,
+        "dominant_condition": "Healthy Skin",
+        "recommendations": [
+          "Ensure adequate sleep to minimize mild under-eye shadows.",
+          "Apply a broad-spectrum SPF daily to protect skin health.",
+          "Maintain a consistent hydration and moisturizing routine.",
+          "Use a gentle cleanser morning and night."
+        ]
+      }
+    },
+    {
+      "id": "06c1f205-3b66-426c-9e71-b9aa3710e499",
+      "timestamp": "2026-04-15T18:50:52.109155",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 15,
+        "acne": 8,
+        "hyperpigmentation": 12,
+        "overall_health_score": 85,
+        "dominant_condition": "Healthy Skin",
+        "recommendations": [
+          "Use a hydrating eye cream to brighten the under-eye area.",
+          "Apply broad-spectrum SPF 30+ daily to maintain even skin tone.",
+          "Maintain a consistent nighttime skincare routine with a gentle cleanser and moisturizer."
+        ]
+      }
+    },
+    {
+      "id": "845e3421-8c39-4e64-8540-45871906fc45",
+      "timestamp": "2026-04-15T18:51:54.469024",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 12,
+        "acne": 3,
+        "hyperpigmentation": 8,
+        "overall_health_score": 88,
+        "dominant_condition": "Healthy Skin",
+        "recommendations": [
+          "Apply a broad-spectrum SPF daily to protect skin evenness.",
+          "Maintain skin hydration with a lightweight moisturizer.",
+          "Get adequate sleep to help reduce the appearance of mild under-eye shadows."
+        ]
+      }
+    },
+    {
+      "id": "0df73592-e754-4db5-ad7d-a59f5e9bdeea",
+      "timestamp": "2026-04-15T18:53:03.485164",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 52,
+        "acne": 48,
+        "hyperpigmentation": 42,
+        "overall_health_score": 48,
+        "dominant_condition": "Dark Circles",
+        "recommendations": [
+          "Consult with a dermatologist for targeted acne and hyperpigmentation treatments like retinoids or azelaic acid.",
+          "Apply a broad-spectrum SPF 30 or higher daily to prevent worsening of dark spots.",
+          "Use a gentle, non-comedogenic cleanser twice daily.",
+          "Consider eye creams containing caffeine or Vitamin K to help with the appearance of dark circles.",
+          "Incorporate Vitamin C or Niacinamide to brighten and even out skin tone."
+        ]
+      }
+    },
+    {
+      "id": "e3312244-c66d-4cec-8f79-54c7750216ae",
+      "timestamp": "2026-04-15T18:56:51.429378",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 28,
+        "acne": 8,
+        "hyperpigmentation": 12,
+        "overall_health_score": 72,
+        "dominant_condition": "Dark Circles",
+        "recommendations": [
+          "Ensure consistent sleep patterns to help reduce the appearance of under-eye circles.",
+          "Use a targeted eye cream with ingredients like Vitamin C or Caffeine.",
+          "Apply daily SPF to protect against further hyperpigmentation.",
+          "Maintain a gentle cleansing and hydration routine."
+        ]
+      }
+    },
+    {
+      "id": "58a80c59-589a-4b50-a905-f3ab854df086",
+      "timestamp": "2026-04-15T18:58:00.587094",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 52,
+        "acne": 58,
+        "hyperpigmentation": 55,
+        "overall_health_score": 42,
+        "dominant_condition": "Acne",
+        "recommendations": [
+          "Consult a dermatologist for prescription-strength acne and hyperpigmentation treatments.",
+          "Use a gentle, non-comedogenic cleanser to avoid further irritation.",
+          "Apply broad-spectrum SPF daily to prevent post-inflammatory hyperpigmentation from worsening.",
+          "Avoid picking or squeezing lesions to minimize the risk of permanent scarring."
+        ]
+      }
+    }
+  ],
+  "aeec00ad-efda-4928-951f-c48a4271996c": [
+    {
+      "id": "fccefd72-05af-407f-9eda-77cbd87da717",
+      "timestamp": "2026-04-15T19:25:44.547554",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 12,
+        "acne": 4,
+        "hyperpigmentation": 6,
+        "overall_health_score": 88,
+        "dominant_condition": "Healthy Skin",
+        "recommendations": [
+          "Maintain a regular skincare routine with a gentle cleanser.",
+          "Ensure adequate sleep to minimize under-eye shadows.",
+          "Apply broad-spectrum sunscreen daily to prevent future spots.",
+          "Keep skin hydrated with a light moisturizer."
+        ]
+      }
+    }
+  ],
+  "5859deb0-d5bc-4d07-abc4-1794105ee832": [
+    {
+      "id": "3d55f609-ea1c-4ad0-aba2-e8da416da605",
+      "timestamp": "2026-04-16T17:12:09.674197",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 65,
+        "acne": 55,
+        "hyperpigmentation": 60,
+        "overall_health_score": 35,
+        "dominant_condition": "Dark Circles",
+        "recommendations": [
+          "Consult a dermatologist for a professional skin assessment.",
+          "Incorporate targeted brightening agents like Vitamin C or Niacinamide.",
+          "Apply a broad-spectrum SPF daily to prevent worsening of hyperpigmentation.",
+          "Ensure adequate sleep and hydration to support skin recovery."
+        ]
+      }
+    },
+    {
+      "id": "27dff65a-b9a0-434f-918b-c78516e3990c",
+      "timestamp": "2026-04-16T18:16:46.665615",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 60,
+        "acne": 55,
+        "hyperpigmentation": 48,
+        "overall_health_score": 40,
+        "dominant_condition": "Dark Circles",
+        "recommendations": [
+          "Consult a dermatologist for a tailored treatment plan for inflammatory acne.",
+          "Use targeted treatments containing salicylic acid or benzoyl peroxide for breakouts.",
+          "Incorporate a vitamin C serum and daily SPF to address hyperpigmentation.",
+          "Consider eye creams with caffeine or niacinamide to help reduce the appearance of dark circles."
+        ]
+      }
+    },
+    {
+      "id": "2a76867a-d182-4eef-bd5a-7f0d0a244084",
+      "timestamp": "2026-04-16T19:13:42.698347",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 12,
+        "acne": 3,
+        "hyperpigmentation": 5,
+        "overall_health_score": 88,
+        "dominant_condition": "Healthy Skin",
+        "recommendations": [
+          "Keep skin hydrated.",
+          "Maintain a regular sleep schedule.",
+          "Apply sunscreen daily."
+        ]
+      }
+    },
+    {
+      "id": "545632f7-fb35-4bd5-b4bc-27e7e7b285e8",
+      "timestamp": "2026-04-16T19:23:05.023602",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 12,
+        "acne": 5,
+        "hyperpigmentation": 8,
+        "overall_health_score": 88,
+        "dominant_condition": "Healthy Skin",
+        "recommendations": [
+          "Maintain a regular cleansing routine.",
+          "Apply SPF daily to prevent UV-induced changes.",
+          "Ensure adequate sleep to minimize under-eye shadows.",
+          "Keep the skin hydrated with a suitable moisturizer."
+        ]
+      }
+    }
+  ],
+  "0f43503d-15fb-4005-9dbe-ef2bfa82cfab": [
+    {
+      "id": "c5f8d070-038a-4f0f-9594-83ae1adbac84",
+      "timestamp": "2026-04-16T17:15:03.145283",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 65,
+        "acne": 58,
+        "hyperpigmentation": 52,
+        "overall_health_score": 35,
+        "dominant_condition": "Dark Circles",
+        "recommendations": [
+          "Consult a dermatologist for a professional acne treatment plan.",
+          "Incorporate a targeted eye cream with caffeine or retinoids for dark circles.",
+          "Use brightening ingredients like Vitamin C or Niacinamide for hyperpigmentation.",
+          "Apply broad-spectrum SPF 50+ daily to prevent worsening of dark spots."
+        ]
+      }
+    }
+  ],
+  "dc082c45-fc5e-4297-9010-f43dbcb80f2b": [
+    {
+      "id": "9ac39491-e792-470a-af67-c0b025f70714",
+      "timestamp": "2026-04-16T17:22:04.746564",
+      "filename": "scan.jpg",
+      "results": {
+        "dark_circles": 62,
+        "acne": 58,
+        "hyperpigmentation": 45,
+        "overall_health_score": 38,
+        "dominant_condition": "Dark Circles",
+        "recommendations": [
+          "Consult with a dermatologist to discuss prescription-strength treatments for acne and hyperpigmentation.",
+          "Incorporate a gentle chemical exfoliant like Salicylic Acid to address clogged pores.",
+          "Apply a vitamin C serum and high-factor broad-spectrum SPF daily to protect and brighten the skin.",
+          "Use a targeted eye cream containing caffeine or retinoids to help reduce the appearance of dark circles."
+        ]
+      }
+    }
+  ]
+}
