@@ -43,3 +43,10 @@ npm run dev
 6. View your charts in the **Dashboard**.
 7. Go to **Care Plan** and generate your AI timeline.
 8. Go to **Products** to browse items and check out.
+
+
+*HERE IS MY DEMO VEDIO OF THIS PROJECT* 
+
+https://youtu.be/88PAfw0gQvo
+
+
